@@ -87,15 +87,22 @@ html, body, [class*="css"] {
 }
 
 /* ── Streamlit input overrides ── */
-.stTextInput > div > div > input {
-    background: rgba(255,255,255,0.05) !important;
-    border: 1px solid rgba(255,140,50,0.25) !important;
+.stTextInput input {
+    background: rgba(255,255,255,0.08) !important;
+    color: #ffffff !important;
+    caret-color: #ff8c32 !important;
+    border: 1px solid rgba(255,140,50,0.3) !important;
     border-radius: 10px !important;
-    color: #f0ebe0 !important;
-    font-family: 'DM Sans', sans-serif !important;
-    font-size: 1rem !important;
-    padding: 0.75rem 1rem !important;
-    transition: border-color 0.2s, box-shadow 0.2s !important;
+}
+
+.stTextInput input::placeholder {
+    color: #9ca3af !important;
+}
+
+.stTextInput input:focus {
+    color: #ffffff !important;
+    background: rgba(255,255,255,0.12) !important;
+    border: 1px solid #ff8c32 !important;
 }
 .stTextInput > div > div > input:focus {
     border-color: #ff8c32 !important;
