@@ -3,8 +3,13 @@ from langchain_mistralai import ChatMistralAI
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from tools import web_search , scrape_url 
-from dotenv import load_dotenv
-load_dotenv()
+
+import os
+import streamlit as st
+
+MISTRAL_API_KEY = st.secrets["MISTRAL_API_KEY"]
+TAVILY_API_KEY = st.secrets["TAVILY_API_KEY"]
+OPENWEATHER_API_KEY = st.secrets["OPENWEATHER_API_KEY"]
 
 llm=ChatMistralAI(model="mistral-small-2506")
 
